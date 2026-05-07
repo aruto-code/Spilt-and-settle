@@ -137,7 +137,7 @@ Response:
 
 ---
 
-## The Algorithm (Interview Talking Point)
+## The Algorithm
 
 The `DebtSimplificationService` uses a **greedy net balance reduction** algorithm:
 
